@@ -1,0 +1,170 @@
+body{
+    background-color: pink;
+}
+
+.first-container {
+  position: relative;
+  background-image: url('siora-photography-LkT5-JCePUY-unsplash.jpg');
+  background-size: cover;
+  background-position: center;
+  height: 400px; 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white; 
+  font-family:Georgia, 'Times New Roman', Times, serif;
+
+
+}
+
+.first-container::before {
+  content: "";
+  position: absolute;
+  top: 0; right: 0; bottom: 0; left: 0;
+  background-color: rgba(0,0,0,0.4);
+}
+
+.first-content{
+  position: relative;
+  z-index: 1;
+}
+
+.first-container h1 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.first-container button {
+  padding: 10px 20px;
+  background-color: #4a2c2a;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+.middle-txt
+
+{
+color: white;
+font-size: 50px;
+text-align: center;
+font-family:Georgia, 'Times New Roman', Times, serif;
+font-weight: 100;
+margin-top: 60px;
+
+ 
+}
+
+
+
+
+
+.perfume-img
+{
+    width: 100%;
+    width: 200px;
+    height: 230px;
+    margin: 30px;
+    border-radius:15%;
+    
+
+}
+
+p{
+    color: white;
+    text-align: center;
+    font-size: 30px;
+
+
+}
+
+.perfume-but
+{
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    margin-left: 69px;
+    border:none;
+    border-radius: 10%;
+    background-color: rgba(255, 0, 217, 0.254);
+    padding: 10px 20px;
+    color: white;
+
+
+}
+
+.container
+{
+    display: flex;
+    justify-content:center;
+    
+}
+.sec-mid-txt
+{   font-size: 40px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow';
+    font-weight:lighter;
+    color: white;
+    align-items: center;
+    margin-top:60px
+    
+}
+.last-txt
+{
+    text-align: center;
+    align-items: center;
+    margin: 20px;
+    margin-right: 30px;
+}
+.fa-circle-check
+{
+ font-size: 50px;
+ text-align: center;
+ align-items: center;
+ color: white;
+ margin-left: 130px;
+}
+.fa-clock
+{
+ font-size: 50px;
+ text-align: center;
+ align-items: center;
+ color: white;
+ margin-left: 130px;
+}
+.fa-truck-fast
+{
+ font-size: 50px;
+ text-align: center;
+ align-items: center;
+ color: white;
+ margin-left: 120px;
+}
+.last-txt{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 40px
+    
+}
+.lastdiv
+{
+    display: flex;
+    justify-content: center;
+    margin-top: 120px;
+}
+h2{
+    text-align: center;
+    color: white;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin-bottom: 50px;
+}
+.lastt
+{
+    margin-top: 0px;
+}
+footer
+{
+    margin-top: 230px;
+}
+.last-footer
+{
+    color: black;
+}
